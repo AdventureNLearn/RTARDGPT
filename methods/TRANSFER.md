@@ -5,7 +5,7 @@
 Use when another person or tool needs to receive a complete result.
 
 1. Agree on the expected contents, version, format, units, destination and permitted audience.
-2. Test with disposable material. Include an empty input, an ordinary case and cases around any size limit.
+2. For a new channel, try a disposable example first. If size limits matter, check what happens around the cutoff.
 3. Compare what arrived with what was intended. Check for lost fields, changed meaning or unreadable content. Compare exact bytes when required.
 4. Check cancellation and retry behavior. Preserve the original and avoid duplicate effects. If receipt is unavailable, label delivery unverified.
 

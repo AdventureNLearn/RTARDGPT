@@ -1,24 +1,27 @@
-# Can someone else continue?
+# Five ways to begin
 
-Use a disposable copy. Choose your own small idea. No account, connection or assistant is required.
+These invented examples show how little you can take with you. Choose your own goal. Skip every example that does not fit.
 
-1. Write one deliverable and one check on the work item. Make a first version and record its location.
-2. Leave one input uncertain. Check whether the result distinguishes what passed from what remains unknown.
-3. Record a proposal without a decision. Verify that another reader can tell it grants no permission.
-4. Write a resume note. Close the project. Reopen only the resume note and follow its references. Can you locate the right version, identify the open issue and take the next step?
-5. Make a second version. Check whether the note flags the earlier version as stale when you compare them. Update the note and retain the earlier decision.
-6. Open the original blank folder. Verify that none of your working data appears there.
+## Make a first project
 
-If a step fails, revise that part of the project copy and repeat the check. Keep useful changes to the blank framework separate from your project content.
+I want a folding map that shows the entrance without opening it. I folded a rough print. The entrance was hidden. I moved the symbol to the front and folded it again. The symbol is visible. I can stop sketching and keep the folded copy as a reference.
 
-## Three small practice cases
+## Build a small tool
 
-Try any one in your own words. Read the check after making your choice.
+I want a list that survives closing and reopening. I saved three items and reopened the list. Only two came back. I kept a copy of the three originals and found that the last row had been left out of the export. After correcting the export, I reopened all three. I have only checked this file format.
 
-- **A missing ending.** You send three labels, Red, Blue and Green. The receiver displays “success” alongside Red and Blue. What is complete? **Check** — Two labels arrived. Preserve the original, find the limit and compare all three after a safe retry.
-- **A changing reference.** The approved sample has a round handle. Two later sketches have square handles. A note proposes a change. **Check** — Record the difference and confirm the decision before changing the reference. If the variation was intentional, record its scope.
-- **A misleading win.** An earlier attempt took ten minutes for ten cards. A new method took six minutes for five cards. **Check** — The new attempt took 72 seconds per card versus 60. Compare equal batches and error rates before deciding. Both the setup time and task difficulty could matter.
+## Keep a creative team consistent
 
-## Leave the framework behind
+We agreed on a round yellow window for a series of illustrations. One drawing shows a square window. We marked that drawing, checked for an intentional exception and corrected only that one. The next artist gets the reference and a note about the change.
 
-Move just the goal, current result, unresolved choice and next action into any other medium. Hide the original folder. Continue one step. If you needed a missing fact, add it to your handoff. If you only needed the original page layout, simplify it.
+## Research a claim
+
+Two announcements say a garden opens Friday. Both quote the same flyer. That gives me one source for the planned date. I can write “scheduled for Friday.” Whether the garden actually opened is still unknown.
+
+## Work with more than one assistant
+
+I gave one assistant a sanitized outline and asked another to check a draft against it. One suggested a new deadline. The outline contained no deadline, so I kept the date open. I combined the edits myself. Neither assistant had access to publish or change the original.
+
+## Take your work elsewhere
+
+Move just the result, an open decision and the next useful action into another note. If you can continue from there, you already have what you need.

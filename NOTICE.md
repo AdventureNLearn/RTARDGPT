@@ -1,4 +1,4 @@
-# RTARDGPT — v1.0.0
+# RTARDGPT — v1.0.1
 
 Copyright © 2026 AdventureNLearn.
 

@@ -8,7 +8,7 @@ Use only the parts helpful to your task. Keep the result wherever you work. If y
 | What does the evidence establish? | [Check a claim](EVIDENCE.md) |
 | Does the new version still fit? | [Check consistency](CONSISTENCY.md) |
 | Did the whole result arrive? | [Verify a transfer](TRANSFER.md) |
-| Did my change help? | [Compare and learn](LEARNING.md) |
+| What should I keep from this experience? | [Learn from real work](LEARNING.md) |
 | Where did we leave off? | [Resume](../RESUME.md) |
 | What deserves attention first? | [Choose the next move](ROUTING.md) |
 | What would change my mind? | [Test a decision](REASONING.md) |

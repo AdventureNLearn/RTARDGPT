@@ -2,9 +2,9 @@
 
 **Skip when** — There is no claim of completion or performance to evaluate yet.
 
-1. Before evaluation, write down the exact artifact, expected outcome, environment, realistic scale and a failure example. Choose separate checks for completeness, behavior and user value.
-2. Inspect the relevant version. An empty test list is untested. Distinguish a design, an inspected implementation, an observed run and an independently repeated result.
-3. Try normal, empty, malformed and boundary cases where safe. For performance, compare the same workload and hardware over repeated trials. Report units, spread, errors and resource use.
-4. If a check fails, keep the smallest failing example. Fix one cause and repeat old and new cases. Do not generalize one device, pilot, historical measurement or target to other conditions.
+1. Name the version, intended use and one visible sign of success. For a small task, one direct check may be enough.
+2. Inspect what actually happened. Distinguish a plan, a finished object, an observed use and someone else repeating the result. An empty list of checks tells you nothing about behavior.
+3. Check any important failure you can safely examine. For speed or capacity claims, note the workload, units, equipment and errors. Keep any claim within the conditions you observed.
+4. If the check fails, keep a small example where permitted, fix what you can and check the affected part. If you cannot observe the outcome, say what remains unknown.
 
-**Useful result** — Expected versus observed, what was skipped, evidence location and limits on the conclusion.
+**Useful result** — What you expected, what you observed and the limits of that observation.
