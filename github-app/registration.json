@@ -1,0 +1,12 @@
+{
+  "name": "RTARDGPT",
+  "homepage_url": "https://github.com/AdventureNLearn/RTARDGPT",
+  "public": false,
+  "webhook_active": false,
+  "request_oauth_on_install": false,
+  "permissions": {
+    "metadata": "read"
+  },
+  "events": [],
+  "registration_url": "https://github.com/settings/apps/new?name=RTARDGPT&description=Optional+read-only+repository+metadata+adapter+for+RTARDGPT.&url=https%3A%2F%2Fgithub.com%2FAdventureNLearn%2FRTARDGPT&public=false&webhook_active=false&request_oauth_on_install=false&metadata=read"
+}
