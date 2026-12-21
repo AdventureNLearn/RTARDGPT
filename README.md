@@ -8,6 +8,12 @@ RTARDGPT is a free-to-use project toolkit subject to its [license](LICENSE), not
 
 Open the [fillable field guide](RTARDGPT-1.0.1.pdf) to work from a phone or print a project sheet.
 
+## Web app and optional GitHub integration
+
+The [web app](docs/README.md) provides a browser-based project builder, searchable methods, and Markdown export. The static site is ready for GitHub Pages; its live address is only established upon publication.
+
+The [optional GitHub App adapter](github-app/README.md) prepares a local project brief from the metadata of a repository you explicitly select. You control registration, installation and credentials. No app is required to use the core framework.
+
 ## Start in 60 seconds
 
 1. [Download the framework as a ZIP](https://github.com/AdventureNLearn/RTARDGPT/archive/refs/heads/main.zip) and unzip it, or simply open [PROJECT.md](PROJECT.md).
