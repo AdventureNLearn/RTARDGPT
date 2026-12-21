@@ -14,6 +14,10 @@ The [web app](docs/README.md) provides a browser-based project builder, searchab
 
 The [optional GitHub App adapter](github-app/README.md) prepares a local project brief from the metadata of a repository you explicitly select. You control registration, installation and credentials. No app is required to use the core framework.
 
+## Optional community space
+
+[Faith & Frens](docs/frens.html) adds a daily Scripture reference, a rotating monthly study, and a local invitation builder. Bible reading, prayer with friends and shared plans open in YouVersion; participation is entirely optional. There is no RTARDGPT community account, live room, or shared prayer database.
+
 ## Start in 60 seconds
 
 1. [Download the framework as a ZIP](https://github.com/AdventureNLearn/RTARDGPT/archive/refs/heads/main.zip) and unzip it, or simply open [PROJECT.md](PROJECT.md).
