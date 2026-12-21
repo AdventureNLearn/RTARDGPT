@@ -2,9 +2,40 @@
 
 *Build anything. Learn everything. Think independently.*
 
-An independent, portable project framework.
+**Got an idea? Start here. No coding experience required.**
 
-A blank project framework · Draft 0.2.1
+RTARDGPT is a free-to-use project toolkit subject to its [license](LICENSE), not a chatbot or an app you install. Use it with your own notes, a human teammate or a compatible AI.
+
+## Start in 60 seconds
+
+1. [Download the framework as a ZIP](https://github.com/AdventureNLearn/RTARDGPT/archive/refs/heads/main.zip) and unzip it, or simply open [PROJECT.md](PROJECT.md).
+2. If using AI, attach the relevant Markdown files (start with PROJECT.md and WORK.md), or paste their contents into your chat. Do not upload secrets or private information.
+3. Copy this prompt, fill in your idea and send it:
+
+```text
+I want to build [your idea].
+I'm a beginner. Use the attached RTARDGPT pages as optional guidance.
+Help me choose one small thing I can make today.
+Explain the steps, help me create it, and show me how to check it works.
+Don't publish, spend money or change external systems without my approval.
+```
+
+No AI? Write your idea in [PROJECT.md](PROJECT.md), pick one task in [WORK.md](WORK.md), and try it yourself.
+
+## Pick something cool to build
+
+| Your idea | First small win | Optional method |
+| --- | --- | --- |
+| A game | A playable one-room prototype | [Build](methods/BUILD.md) |
+| A meme or comic | One original panel | [Creative](methods/CREATIVE.md) |
+| A website | One working page | [Interfaces](methods/INTERFACES.md) |
+| A movie | A short scene with consistent characters | [Consistency](methods/CONSISTENCY.md) |
+| Learn a new skill | One exercise you can explain | [Learning](methods/LEARNING.md) |
+| Investigate a claim | One sourced finding | [Research](methods/RESEARCH.md) |
+
+These are examples, not requirements. Use only what helps. AI may make mistakes; inspect its outputs before relying on them. The toolkit does not run tools or enforce permissions automatically.
+
+## The full framework
 
 **Start with one sentence.** I want ___ for ___ and I’ll know it works when ___.
 
