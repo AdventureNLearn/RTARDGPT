@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="description" content="RTARDGPT — independent project creation and optional GitHub repository integration"><title>RTARDGPT | Build something.</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--bg:#061014;--panel:#0c1e25;--line:#26414a;--cyan:#77daf0;--white:#e3eff0;--muted:#a3bcc0;--green:#a3d391}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.6 system-ui,sans-serif}a{color:var(--cyan);text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}header{background:#061014;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}.top,.wrap,footer{width:min(1120px,92vw);margin:auto}.top{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px;flex-wrap:wrap}.brand{font-size:20px;font-weight:850;letter-spacing:.07em;color:var(--cyan);text-decoration:none}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--muted);font-size:14px;font-weight:600;text-decoration:none}nav a:hover{color:var(--cyan)}.hero{position:relative;background:#020709;border-bottom:1px solid var(--line);overflow:hidden}.hero img{display:block;width:100%;max-height:605px;object-fit:contain;background:#020709}.intro{display:flex;align-items:end;justify-content:space-between;gap:30px;margin:34px 0 42px}.eyebrow{font:700 .8rem/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--green)}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.5rem,6vw,5.6rem);line-height:.98;letter-spacing:-.06em;margin:10px 0 17px}h2{font-size:clamp(1.8rem,3.4vw,2.8rem);letter-spacing:-.04em;line-height:1.15;margin:10px 0 13px}h3{font-size:1.1rem;letter-spacing:.02em;color:var(--green);margin:8px 0 12px}p{color:var(--muted)}.intro p{max-width:59ch;font-size:1.1rem}.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.btn,button{font:700 1rem/1.25 system-ui;border-radius:6px;border:1px solid var(--line);padding:13px 17px;cursor:pointer;background:var(--cyan);color:#07181c;text-decoration:none;white-space:normal;text-align:center}.btn:hover,button:hover{filter:brightness(1.13)}.btn.alt,button.alt{background:#10232b;color:var(--white);border:1px solid #49646b}.panel{border:1px solid var(--line);background:var(--panel);border-radius:12px;margin:22px 0 48px;padding:clamp(17px,4vw,30px)}.columns{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}label{display:block;margin:13px 0 5px;font-weight:650;color:var(--white)}input,textarea{width:100%;border:1px solid #42606a;padding:12px;border-radius:6px;background:#061117;color:var(--white);font:inherit;resize:vertical}textarea{min-height:84px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#061117;color:#e1edf0;padding:16px;border:1px solid var(--line);border-radius:6px;font:14px/1.6 ui-monospace,monospace;min-height:130px;max-height:380px;overflow:auto}.note{font-size:.9rem;color:var(--muted);margin:10px 0}.result{margin-top:12px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.methodgroup{margin:21px 0}.method{border-top:1px solid var(--line)}.method:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:15px 0;font-weight:700;color:var(--cyan)}.reading{padding:0 12px 15px}.reading p{padding:6px 0;color:var(--white)}.libraryhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:end}#search{max-width:340px}.librarygrid{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px}footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted)}.spacer{height:15px}#start,#methods,#github{scroll-margin-top:90px}.hint{color:var(--green);min-height:1.6em}.small{font-size:.9rem}.github .actions{margin-top:17px}details[hidden]{display:none}
+@media(max-width:770px){.top{padding:9px 0}.brand{font-size:17px}nav{gap:9px}nav a{font-size:13px}.intro{display:block;margin:26px 0}.intro .actions{margin-top:17px}.columns,.librarygrid{grid-template-columns:1fr;gap:15px}.hero img{max-height:none}.btn,button{min-height:46px}.panel{margin-bottom:30px}}
+</style></head><body>
+<header><div class="top"><a class="brand" href="#top">RTARDGPT</a><nav aria-label="Navigation"><a href="#start">Build</a><a href="#methods">Methods</a><a href="#github">GitHub</a></nav></div></header>
+<div class="hero" id="top"><img src="frog.webp" width="1536" height="1031" alt="Cyberpunk frog in a dark control room; the RTARDGPT hologram reads Answers. Just not the ones you wanted."></div>
+<main class="wrap"><div class="intro"><div><div class="eyebrow">Independent creation toolkit / 1.0.1</div><h1>Build something.<br>Think for yourself.</h1><p>Bring your own idea. Make one useful thing, check what happened and keep what helped. The roadmap belongs to you.</p></div><div class="actions"><a class="btn" href="#start">Start building</a><a class="btn alt" href="https://github.com/AdventureNLearn/RTARDGPT">GitHub source</a></div></div>
+<section id="start"><h2>Make your project</h2><p>Fill only what matters. Your entries stay on this page until you choose to copy or download them.</p>
+<div class="panel columns"><form id="project">
+<label for="goal">What do you want to build?</label><textarea id="goal" placeholder="My idea..." maxlength="3000"></textarea>
+<label for="who">Who is it for?</label><input id="who" placeholder="Your audience" maxlength="500">
+<label for="check">What would success look like?</label><textarea id="check" placeholder="A visible result..." maxlength="2000"></textarea>
+<label for="bounds">What should stay fixed, private or out of scope?</label><textarea id="bounds" placeholder="Optional boundaries..." maxlength="2000"></textarea>
+<label for="repo">GitHub repository (optional)</label><input id="repo" placeholder="owner/repository" maxlength="200" spellcheck="false">
+</form><div><h3>Project brief</h3><pre id="output" tabindex="0"></pre><div class="toolbar"><button type="button" id="copy">Copy brief</button><button class="alt" id="download" type="button">Download Markdown</button><button class="alt" id="reset" type="button">Start over</button></div><p id="status" class="hint" role="status" aria-live="polite"></p><p class="note">Paste the brief into any compatible assistant or use it in your own notes. No automatic requests, accounts, publishing or repository changes occur.</p></div></div></section>
+<section id="methods"><div class="libraryhead"><div><div class="eyebrow">Choose what helps</div><h2>19 optional methods</h2></div><div><label for="search">Find a method</label><input type="search" id="search" placeholder="Search by problem or skill"></div></div><p id="count" role="status">19 methods</p><div class="librarygrid"><section class="methodgroup"><h3>Start &amp; decide</h3><details class="method" data-search="start &amp; decide choose the next move what deserves attention first? # choose the next move
+
+**skip when** — one clear, permitted action already has a success check.
+
+1. when requests compete, separate the desired outcome from a suggested tool. write down who benefits, the deadline if real, and the cost of a mistake.
+2. split independent outcomes. mark each ready, waiting on evidence, or waiting on permission. start with the smallest reversible action that answers the most important question.
+3. for a familiar low-risk task, do it directly. for a new or consequential task, identify the specific knowledge or review needed. a list of available helpers proves neither access nor readiness.
+4. if the scope changes, preserve finished work and revisit only affected choices. stop adding process once you have a checkable result.
+
+**useful result** — one action, its boundary, the success check and anything genuinely blocked.
+"><summary>Choose the next move</summary><div class="reading"><p><b>Skip when</b> — One clear, permitted action already has a success check.</p><p>1. When requests compete, separate the desired outcome from a suggested tool. Write down who benefits, the deadline if real, and the cost of a mistake.</p><p>2. Split independent outcomes. Mark each ready, waiting on evidence, or waiting on permission. Start with the smallest reversible action that answers the most important question.</p><p>3. For a familiar low-risk task, do it directly. For a new or consequential task, identify the specific knowledge or review needed. A list of available helpers proves neither access nor readiness.</p><p>4. If the scope changes, preserve finished work and revisit only affected choices. Stop adding process once you have a checkable result.</p><p><b>Useful result</b> — One action, its boundary, the success check and anything genuinely blocked.</p></div></details><details class="method" data-search="start &amp; decide find prior work can i reuse something? # find prior work
+
+**skip when** — the task is a one-off and finding prior work would cost more than recreating it.
+
+use before starting something that may already exist.
+
+1. describe the outcome in ordinary words. search permitted notes and prior work for that outcome, including failed attempts.
+2. compare the closest match with today&#x27;s audience, inputs, constraints and success condition. check what you may use and what needs attribution.
+3. distinguish a useful idea from a working component. identify the smallest piece worth adapting and its dependencies.
+4. try it on a disposable sample. keep the original intact. if nothing fits, record the specific gap.
+
+return the selected approach, source and version, limits on reuse, sample result and remaining gap.
+
+if permission is unclear, hold the material aside. build your own sample from the need you identified and check it against the same goal.
+"><summary>Find prior work</summary><div class="reading"><p><b>Skip when</b> — The task is a one-off and finding prior work would cost more than recreating it.</p><p>Use before starting something that may already exist.</p><p>1. Describe the outcome in ordinary words. Search permitted notes and prior work for that outcome, including failed attempts.</p><p>2. Compare the closest match with today&#x27;s audience, inputs, constraints and success condition. Check what you may use and what needs attribution.</p><p>3. Distinguish a useful idea from a working component. Identify the smallest piece worth adapting and its dependencies.</p><p>4. Try it on a disposable sample. Keep the original intact. If nothing fits, record the specific gap.</p><p>Return the selected approach, source and version, limits on reuse, sample result and remaining gap.</p><p>If permission is unclear, hold the material aside. Build your own sample from the need you identified and check it against the same goal.</p></div></details><details class="method" data-search="start &amp; decide test a decision what would change my mind? # test a decision
+
+**skip when** — the choice is trivial, reversible and already meets your needs.
+
+1. when several explanations or choices fit, state your goal in your own words. separate constraints from preferences and name the tradeoff.
+2. include leaving things alone. compare options on the same criteria, effort, reversibility and who carries the downside. state your strongest objection to the favorite.
+3. vary the most uncertain assumption. look for a case where your preferred option loses. apply the same test to alternatives without giving weak evidence equal weight.
+4. if the choice flips, run the cheapest safe check that distinguishes the options. if evidence remains tied, preserve the tie and let the decision maker choose.
+
+**useful result** — a recommendation, its strongest alternative and a specific reason to reopen the decision.
+"><summary>Test a decision</summary><div class="reading"><p><b>Skip when</b> — The choice is trivial, reversible and already meets your needs.</p><p>1. When several explanations or choices fit, state your goal in your own words. Separate constraints from preferences and name the tradeoff.</p><p>2. Include leaving things alone. Compare options on the same criteria, effort, reversibility and who carries the downside. State your strongest objection to the favorite.</p><p>3. Vary the most uncertain assumption. Look for a case where your preferred option loses. Apply the same test to alternatives without giving weak evidence equal weight.</p><p>4. If the choice flips, run the cheapest safe check that distinguishes the options. If evidence remains tied, preserve the tie and let the decision maker choose.</p><p><b>Useful result</b> — A recommendation, its strongest alternative and a specific reason to reopen the decision.</p></div></details><details class="method" data-search="start &amp; decide adapt local knowledge can i apply this in a different setting? # adapt local knowledge
+
+**skip when** — the context is unchanged and the current source still applies.
+
+1. when moving a procedure, identify the applicable place, time, authority, vocabulary and exceptions. start with one bounded example and the current primary source.
+2. separate stable identifiers from changing links. check effective dates, units, source scope and required documents. use proximity or a directory entry only to find candidates.
+3. check the case you have. look for exceptions or missing information. if sources disagree or a decision requires qualified judgment, keep the affected answer open and identify who can resolve it.
+4. label partial coverage and illustrative estimates. avoid implying endorsement, certification or permission. repeat the check before extending the procedure to another setting.
+
+**useful result** — a scoped checklist with verified fields, provisional references and explicit exceptions.
+"><summary>Adapt local knowledge</summary><div class="reading"><p><b>Skip when</b> — The context is unchanged and the current source still applies.</p><p>1. When moving a procedure, identify the applicable place, time, authority, vocabulary and exceptions. Start with one bounded example and the current primary source.</p><p>2. Separate stable identifiers from changing links. Check effective dates, units, source scope and required documents. Use proximity or a directory entry only to find candidates.</p><p>3. Check the case you have. Look for exceptions or missing information. If sources disagree or a decision requires qualified judgment, keep the affected answer open and identify who can resolve it.</p><p>4. Label partial coverage and illustrative estimates. Avoid implying endorsement, certification or permission. Repeat the check before extending the procedure to another setting.</p><p><b>Useful result</b> — A scoped checklist with verified fields, provisional references and explicit exceptions.</p></div></details></section><section class="methodgroup"><h3>Make &amp; connect</h3><details class="method" data-search="make &amp; connect build one complete example how do i turn an idea into something usable? # build one complete example
+
+**skip when** — you only need to discuss an idea and have no action to prototype.
+
+1. pick one real user action. describe the starting state, inputs, expected visible change and a failure the user must be able to recover from.
+2. sketch the shortest path from input to result. make a small version with disposable data. distinguish sample, preview, saved result and delivered result.
+3. walk through the action from beginning to end. check clarity and accessibility. for software, try a fresh start, old saved settings, an alternative input, undo and export. preserve the person’s current choices.
+4. notice where you or someone else hesitates. remove one obstacle and try again. if the machinery works but the output misses the creative or practical goal, keep that criterion open.
+
+**useful result** — one usable example, the observed friction and a next improvement tied to evidence.
+"><summary>Build one complete example</summary><div class="reading"><p><b>Skip when</b> — You only need to discuss an idea and have no action to prototype.</p><p>1. Pick one real user action. Describe the starting state, inputs, expected visible change and a failure the user must be able to recover from.</p><p>2. Sketch the shortest path from input to result. Make a small version with disposable data. Distinguish sample, preview, saved result and delivered result.</p><p>3. Walk through the action from beginning to end. Check clarity and accessibility. For software, try a fresh start, old saved settings, an alternative input, undo and export. Preserve the person’s current choices.</p><p>4. Notice where you or someone else hesitates. Remove one obstacle and try again. If the machinery works but the output misses the creative or practical goal, keep that criterion open.</p><p><b>Useful result</b> — One usable example, the observed friction and a next improvement tied to evidence.</p></div></details><details class="method" data-search="make &amp; connect set a creative reference how do i keep a collection coherent? # set a creative reference
+
+**skip when** — you are experimenting with unrelated pieces and want no shared style.
+
+1. for a series or revision, choose a representative sample and agree on stable traits such as proportions, palette, voice, setting and tone. name intentional variations. keep original assets and permissions with their source project.
+2. make a small proof before producing the full set. compare it side by side with the reference. check silhouette, scale, text legibility, framing and recognizability at the intended size.
+3. for timed work, use unique item ids, positive lengths, common units and explicit overlaps. check missing assets, pose and direction across cuts, dialogue timing, sound transitions and the final total. separate planned timing from measured output.
+4. inspect the actual result at normal speed or size. if it drifts, repair the first mismatch and its neighbors. keep alternate takes separate until a change to the reference is agreed.
+
+**useful result** — reference version, accepted sample, exception list, affected items and remaining quality or rights questions.
+
+for a fixed frame rate, divide the total frame count by frames per second. subtract overlaps counted twice and add intentional gaps. with mixed rates, convert each span to elapsed time first.
+"><summary>Set a creative reference</summary><div class="reading"><p><b>Skip when</b> — You are experimenting with unrelated pieces and want no shared style.</p><p>1. For a series or revision, choose a representative sample and agree on stable traits such as proportions, palette, voice, setting and tone. Name intentional variations. Keep original assets and permissions with their source project.</p><p>2. Make a small proof before producing the full set. Compare it side by side with the reference. Check silhouette, scale, text legibility, framing and recognizability at the intended size.</p><p>3. For timed work, use unique item IDs, positive lengths, common units and explicit overlaps. Check missing assets, pose and direction across cuts, dialogue timing, sound transitions and the final total. Separate planned timing from measured output.</p><p>4. Inspect the actual result at normal speed or size. If it drifts, repair the first mismatch and its neighbors. Keep alternate takes separate until a change to the reference is agreed.</p><p><b>Useful result</b> — Reference version, accepted sample, exception list, affected items and remaining quality or rights questions.</p><p>For a fixed frame rate, divide the total frame count by frames per second. Subtract overlaps counted twice and add intentional gaps. With mixed rates, convert each span to elapsed time first.</p></div></details><details class="method" data-search="make &amp; connect design for the next decision how do i show complex information clearly? # design for the next decision
+
+**skip when** — plain text already answers the question clearly.
+
+1. choose the question a viewer must answer. start with a readable list or sketch. add layers, movement or depth only if they improve that answer.
+2. show units, source dates, scale, coverage, uncertainty and a legend. distinguish measured, reconstructed, simulated and illustrative values. keep unknowns visible as unknowns.
+3. keep unlocated entries in a separate list. avoid invented positions, routes or precision. offer a text equivalent and a low-detail view. check contrast and meaning without color.
+4. try to locate a key item and explain its limits, alone or with someone else. if the display suggests false certainty or hides the action, simplify it and repeat.
+
+**useful result** — a readable view, its equivalent summary, missing coverage and the intended decision.
+"><summary>Design for the next decision</summary><div class="reading"><p><b>Skip when</b> — Plain text already answers the question clearly.</p><p>1. Choose the question a viewer must answer. Start with a readable list or sketch. Add layers, movement or depth only if they improve that answer.</p><p>2. Show units, source dates, scale, coverage, uncertainty and a legend. Distinguish measured, reconstructed, simulated and illustrative values. Keep unknowns visible as unknowns.</p><p>3. Keep unlocated entries in a separate list. Avoid invented positions, routes or precision. Offer a text equivalent and a low-detail view. Check contrast and meaning without color.</p><p>4. Try to locate a key item and explain its limits, alone or with someone else. If the display suggests false certainty or hides the action, simplify it and repeat.</p><p><b>Useful result</b> — A readable view, its equivalent summary, missing coverage and the intended decision.</p></div></details><details class="method" data-search="make &amp; connect check the connection will two parts work together? # check the connection
+
+**skip when** — there is no exchange between people, formats or components.
+
+1. when a handoff crosses a boundary, name the sender, receiver and actual route. a form, generated instruction or documented endpoint establishes only one part of the route.
+2. agree on a tiny example with version, identifiers, units, date convention, required and optional fields, empty values, limits and error meaning. a paper example works.
+3. walk it through both ends with permission. check what was sent, received, interpreted and acknowledged. try a missing field, duplicate, unsupported version and interrupted retry.
+4. preserve incompatible inputs unchanged. use an explicit conversion on a copy and compare the result, or decline it with a clear reason. offer a manual path when automation is absent.
+
+**useful result** — a worked exchange, remaining dependencies, compatibility limits and any unobserved step.
+"><summary>Check the connection</summary><div class="reading"><p><b>Skip when</b> — There is no exchange between people, formats or components.</p><p>1. When a handoff crosses a boundary, name the sender, receiver and actual route. A form, generated instruction or documented endpoint establishes only one part of the route.</p><p>2. Agree on a tiny example with version, identifiers, units, date convention, required and optional fields, empty values, limits and error meaning. A paper example works.</p><p>3. Walk it through both ends with permission. Check what was sent, received, interpreted and acknowledged. Try a missing field, duplicate, unsupported version and interrupted retry.</p><p>4. Preserve incompatible inputs unchanged. Use an explicit conversion on a copy and compare the result, or decline it with a clear reason. Offer a manual path when automation is absent.</p><p><b>Useful result</b> — A worked exchange, remaining dependencies, compatibility limits and any unobserved step.</p></div></details></section><section class="methodgroup"><h3>Check the work</h3><details class="method" data-search="check the work check a claim what does the evidence establish? # check a claim
+
+**skip when** — no factual claim affects the next choice.
+
+use when a decision depends on a statement being true.
+
+1. write the smallest claim you can check, including the relevant date and version.
+2. locate the original record. identify conflicting evidence and sources that repeat the same account.
+3. state what you observed, what you inferred and what you assumed. separate missing proof from contrary proof. preserve disagreement when the records cannot settle it.
+4. narrow the claim to what the record supports. name the next check that would change your conclusion.
+
+return the claim, source, observation, limit and conclusion. a plan establishes intent. completion needs evidence of the result.
+"><summary>Check a claim</summary><div class="reading"><p><b>Skip when</b> — No factual claim affects the next choice.</p><p>Use when a decision depends on a statement being true.</p><p>1. Write the smallest claim you can check, including the relevant date and version.</p><p>2. Locate the original record. Identify conflicting evidence and sources that repeat the same account.</p><p>3. State what you observed, what you inferred and what you assumed. Separate missing proof from contrary proof. Preserve disagreement when the records cannot settle it.</p><p>4. Narrow the claim to what the record supports. Name the next check that would change your conclusion.</p><p>Return the claim, source, observation, limit and conclusion. A plan establishes intent. Completion needs evidence of the result.</p></div></details><details class="method" data-search="check the work trace a claim to its source how do i investigate a disputed story? # trace a claim to its source
+
+**skip when** — a single uncontested observation answers the question within its limits.
+
+1. for a contested question, define the population, period, terms and what would count against the claim. collect original records with dates, versions, relevant passages and limits on use.
+2. trace repeated reports back to their origin. keep a correction history. distinguish event date, publication date and retrieval date. flag missing periods or selected samples.
+3. read surrounding context. a matching phrase, nearby point, association or similar image is a lead. test other explanations before attributing intent, ownership, influence or cause.
+4. seek a contrary record under the same criteria. record what is missing separately from what conflicts. withhold a score when its underlying observation is absent.
+
+**useful result** — a short finding with the source trail, competing account, confidence limits and next discriminating check.
+"><summary>Trace a claim to its source</summary><div class="reading"><p><b>Skip when</b> — A single uncontested observation answers the question within its limits.</p><p>1. For a contested question, define the population, period, terms and what would count against the claim. Collect original records with dates, versions, relevant passages and limits on use.</p><p>2. Trace repeated reports back to their origin. Keep a correction history. Distinguish event date, publication date and retrieval date. Flag missing periods or selected samples.</p><p>3. Read surrounding context. A matching phrase, nearby point, association or similar image is a lead. Test other explanations before attributing intent, ownership, influence or cause.</p><p>4. Seek a contrary record under the same criteria. Record what is missing separately from what conflicts. Withhold a score when its underlying observation is absent.</p><p><b>Useful result</b> — A short finding with the source trail, competing account, confidence limits and next discriminating check.</p></div></details><details class="method" data-search="check the work check consistency does the new version still fit? # check consistency
+
+**skip when** — variation is intentional and no shared property needs to stay fixed.
+
+use for a sequence, collection or revision that should follow a common reference.
+
+1. identify the agreed reference and version. list the properties that must stay fixed and any deliberate exceptions.
+2. compare each item with the reference and its neighbors. check identifiers, order, units, boundaries and missing inputs as applicable.
+3. separate observed differences from items you could not inspect. check permission to use each relevant input before sharing.
+4. change only the affected parts within scope. recheck those parts and their neighbors.
+
+return affected item ids, differences, missing evidence and the smallest correction. a complete list of files alone cannot establish the quality of their contents.
+"><summary>Check consistency</summary><div class="reading"><p><b>Skip when</b> — Variation is intentional and no shared property needs to stay fixed.</p><p>Use for a sequence, collection or revision that should follow a common reference.</p><p>1. Identify the agreed reference and version. List the properties that must stay fixed and any deliberate exceptions.</p><p>2. Compare each item with the reference and its neighbors. Check identifiers, order, units, boundaries and missing inputs as applicable.</p><p>3. Separate observed differences from items you could not inspect. Check permission to use each relevant input before sharing.</p><p>4. Change only the affected parts within scope. Recheck those parts and their neighbors.</p><p>Return affected item IDs, differences, missing evidence and the smallest correction. A complete list of files alone cannot establish the quality of their contents.</p></div></details><details class="method" data-search="check the work check the result in context what actually worked? # check the result in context
+
+**skip when** — there is no claim of completion or performance to evaluate yet.
+
+1. name the version, intended use and one visible sign of success. for a small task, one direct check may be enough.
+2. inspect what actually happened. distinguish a plan, a finished object, an observed use and someone else repeating the result. an empty list of checks tells you nothing about behavior.
+3. check any important failure you can safely examine. for speed or capacity claims, note the workload, units, equipment and errors. keep any claim within the conditions you observed.
+4. if the check fails, keep a small example where permitted, fix what you can and check the affected part. if you cannot observe the outcome, say what remains unknown.
+
+**useful result** — what you expected, what you observed and the limits of that observation.
+"><summary>Check the result in context</summary><div class="reading"><p><b>Skip when</b> — There is no claim of completion or performance to evaluate yet.</p><p>1. Name the version, intended use and one visible sign of success. For a small task, one direct check may be enough.</p><p>2. Inspect what actually happened. Distinguish a plan, a finished object, an observed use and someone else repeating the result. An empty list of checks tells you nothing about behavior.</p><p>3. Check any important failure you can safely examine. For speed or capacity claims, note the workload, units, equipment and errors. Keep any claim within the conditions you observed.</p><p>4. If the check fails, keep a small example where permitted, fix what you can and check the affected part. If you cannot observe the outcome, say what remains unknown.</p><p><b>Useful result</b> — What you expected, what you observed and the limits of that observation.</p></div></details></section><section class="methodgroup"><h3>Work together</h3><details class="method" data-search="work together divide work without collisions how can several people contribute safely? # divide work without collisions
+
+**skip when** — you work alone and no shared output or approval is involved.
+
+1. for shared work, identify who can approve each consequential action and which version is in scope. solo work can use one person and a second pass.
+2. agree on separate outputs or designate one editor per shared part. exchange just the goal, permitted inputs, constraints, interface and acceptance example. let reviewers reach their own conclusions.
+3. check contributions against the agreed outcome. record disagreement and credit. do not count a second pass by the same contributor as independent review.
+4. before combining edits, recheck the starting version. if it changed, preserve both copies, reconcile the overlap and check again. a request, queue entry or handoff alone grants no new authority.
+
+**useful result** — who changed what, evidence reviewed, open disagreements and who can accept the result.
+"><summary>Divide work without collisions</summary><div class="reading"><p><b>Skip when</b> — You work alone and no shared output or approval is involved.</p><p>1. For shared work, identify who can approve each consequential action and which version is in scope. Solo work can use one person and a second pass.</p><p>2. Agree on separate outputs or designate one editor per shared part. Exchange just the goal, permitted inputs, constraints, interface and acceptance example. Let reviewers reach their own conclusions.</p><p>3. Check contributions against the agreed outcome. Record disagreement and credit. Do not count a second pass by the same contributor as independent review.</p><p>4. Before combining edits, recheck the starting version. If it changed, preserve both copies, reconcile the overlap and check again. A request, queue entry or handoff alone grants no new authority.</p><p><b>Useful result</b> — Who changed what, evidence reviewed, open disagreements and who can accept the result.</p></div></details><details class="method" data-search="work together protect inputs and respect rights what can leave this workspace? # protect inputs and respect rights
+
+**skip when** — no new access, sharing, reuse or change to existing boundaries is involved.
+
+1. before copying or connecting, list what might leave, where it goes and who can see it. include remote images, maps, logs, clipboard, backups and hidden metadata.
+2. check rights separately for instructions, software, data, images, likenesses and finished output. record origin, permission, attribution and restrictions. replace unclear material with an original or synthetic example.
+3. prefer a clean copy with only the needed fields. keep secrets outside shared files. local tools may inherit broad privileges. check actual isolation and permissions before trusting a boundary.
+4. inspect the exact outgoing version and audience. cancel must stop the action. if an external service is optional, explain the data exchange and offer an offline or manual route. hold uncertain transfers.
+
+**useful result** — a permitted subset, attribution, unresolved restrictions and the exact scope of any approval.
+"><summary>Protect inputs and respect rights</summary><div class="reading"><p><b>Skip when</b> — No new access, sharing, reuse or change to existing boundaries is involved.</p><p>1. Before copying or connecting, list what might leave, where it goes and who can see it. Include remote images, maps, logs, clipboard, backups and hidden metadata.</p><p>2. Check rights separately for instructions, software, data, images, likenesses and finished output. Record origin, permission, attribution and restrictions. Replace unclear material with an original or synthetic example.</p><p>3. Prefer a clean copy with only the needed fields. Keep secrets outside shared files. Local tools may inherit broad privileges. Check actual isolation and permissions before trusting a boundary.</p><p>4. Inspect the exact outgoing version and audience. Cancel must stop the action. If an external service is optional, explain the data exchange and offer an offline or manual route. Hold uncertain transfers.</p><p><b>Useful result</b> — A permitted subset, attribution, unresolved restrictions and the exact scope of any approval.</p></div></details><details class="method" data-search="work together verify a transfer did the whole result arrive? # verify a transfer
+
+**skip when** — the result stays in place and nobody needs a copy.
+
+use when another person or tool needs to receive a complete result.
+
+1. agree on the expected contents, version, format, units, destination and permitted audience.
+2. for a new channel, try a disposable example first. if size limits matter, check what happens around the cutoff.
+3. compare what arrived with what was intended. check for lost fields, changed meaning or unreadable content. compare exact bytes when required.
+4. check cancellation and retry behavior. preserve the original and avoid duplicate effects. if receipt is unavailable, label delivery unverified.
+
+return what arrived, what changed, what remains unknown and how to recover safely.
+
+for text, try a long entry with a multi-byte character at the cutoff and a required field at the end. reopen the received copy. check that the last field and character survived. a matching fingerprint supports byte equality only. if a channel shortens the result, offer a complete file or numbered parts with a total count and recheck after reassembly. never silently switch destinations on cancellation.
+"><summary>Verify a transfer</summary><div class="reading"><p><b>Skip when</b> — The result stays in place and nobody needs a copy.</p><p>Use when another person or tool needs to receive a complete result.</p><p>1. Agree on the expected contents, version, format, units, destination and permitted audience.</p><p>2. For a new channel, try a disposable example first. If size limits matter, check what happens around the cutoff.</p><p>3. Compare what arrived with what was intended. Check for lost fields, changed meaning or unreadable content. Compare exact bytes when required.</p><p>4. Check cancellation and retry behavior. Preserve the original and avoid duplicate effects. If receipt is unavailable, label delivery unverified.</p><p>Return what arrived, what changed, what remains unknown and how to recover safely.</p><p>For text, try a long entry with a multi-byte character at the cutoff and a required field at the end. Reopen the received copy. Check that the last field and character survived. A matching fingerprint supports byte equality only. If a channel shortens the result, offer a complete file or numbered parts with a total count and recheck after reassembly. Never silently switch destinations on cancellation.</p></div></details><details class="method" data-search="work together keep working context small how much history should i carry forward? # keep working context small
+
+**skip when** — the task ends now and nothing needs to be carried forward.
+
+1. when history grows, write a short working note with the current goal, agreed decisions, last checked result, open questions and next action. link back to dated originals where permitted.
+2. keep stable references separate from temporary notes. bring in only the relevant excerpt. record who supplied it and whether it is an observation, interpretation or preference.
+3. when new evidence conflicts, keep both versions and mark what replaced what, when and why. never silently import archived settings, identities or permissions.
+4. try resuming from the note alone. if the first action is unclear, add the missing detail. if the source changed, refresh the note before relying on it.
+
+**useful result** — a portable summary someone can use without access to the original conversation.
+"><summary>Keep working context small</summary><div class="reading"><p><b>Skip when</b> — The task ends now and nothing needs to be carried forward.</p><p>1. When history grows, write a short working note with the current goal, agreed decisions, last checked result, open questions and next action. Link back to dated originals where permitted.</p><p>2. Keep stable references separate from temporary notes. Bring in only the relevant excerpt. Record who supplied it and whether it is an observation, interpretation or preference.</p><p>3. When new evidence conflicts, keep both versions and mark what replaced what, when and why. Never silently import archived settings, identities or permissions.</p><p>4. Try resuming from the note alone. If the first action is unclear, add the missing detail. If the source changed, refresh the note before relying on it.</p><p><b>Useful result</b> — A portable summary someone can use without access to the original conversation.</p></div></details></section><section class="methodgroup"><h3>Recover &amp; learn</h3><details class="method" data-search="recover &amp; learn recover without losing work what if work breaks or stops halfway? # recover without losing work
+
+**skip when** — nothing changed and there is no interrupted or risky operation.
+
+1. before a risky change, identify the last known good version, a safe copy, the permitted scope and the condition for stopping. practice restoration on disposable material.
+2. after interruption, pause new writes. compare intended and observed state at each end. record what completed, what failed and what is uncertain.
+3. if a retry might duplicate an effect, find a receipt or confirm actual state first. preserve intervening edits. restore only the affected portion with authority.
+4. recheck the failing case and one neighboring case. if recovery cannot be verified, keep both versions and explain the remaining risk.
+
+**useful result** — a recovery point, observed state, repair evidence and a prevention check.
+"><summary>Recover without losing work</summary><div class="reading"><p><b>Skip when</b> — Nothing changed and there is no interrupted or risky operation.</p><p>1. Before a risky change, identify the last known good version, a safe copy, the permitted scope and the condition for stopping. Practice restoration on disposable material.</p><p>2. After interruption, pause new writes. Compare intended and observed state at each end. Record what completed, what failed and what is uncertain.</p><p>3. If a retry might duplicate an effect, find a receipt or confirm actual state first. Preserve intervening edits. Restore only the affected portion with authority.</p><p>4. Recheck the failing case and one neighboring case. If recovery cannot be verified, keep both versions and explain the remaining risk.</p><p><b>Useful result</b> — A recovery point, observed state, repair evidence and a prevention check.</p></div></details><details class="method" data-search="recover &amp; learn learn from real work what should i keep from this experience? # learn from real work
+
+**skip when** — nothing useful would change if you wrote this down.
+
+1. start with a real moment that saved effort, caused trouble or surprised you. name the goal and the conditions that mattered.
+2. describe what happened in plain words. separate what you saw from your explanation. a single experience can be useful even when you have nothing to compare it with.
+3. choose one practical change to keep, try or abandon. state where it might fail. if a different example turns up later, update the advice.
+4. keep the lesson for yourself or share a stripped-down example with permission. preserve exceptions. drop advice that no longer helps.
+
+**useful result** — “when this happens, try this. here is what i saw, and here is what i still don’t know.”
+
+if you happen to have earlier results, compare like units and note differences in quality, setup or conditions. two different workloads may explain a time difference. a comparison is optional.
+"><summary>Learn from real work</summary><div class="reading"><p><b>Skip when</b> — Nothing useful would change if you wrote this down.</p><p>1. Start with a real moment that saved effort, caused trouble or surprised you. Name the goal and the conditions that mattered.</p><p>2. Describe what happened in plain words. Separate what you saw from your explanation. A single experience can be useful even when you have nothing to compare it with.</p><p>3. Choose one practical change to keep, try or abandon. State where it might fail. If a different example turns up later, update the advice.</p><p>4. Keep the lesson for yourself or share a stripped-down example with permission. Preserve exceptions. Drop advice that no longer helps.</p><p><b>Useful result</b> — “When this happens, try this. Here is what I saw, and here is what I still don’t know.”</p><p>If you happen to have earlier results, compare like units and note differences in quality, setup or conditions. Two different workloads may explain a time difference. A comparison is optional.</p></div></details><details class="method" data-search="recover &amp; learn transfer a skill through practice how can someone else learn this skill? # transfer a skill through practice
+
+**skip when** — nobody is trying to learn or pass on the procedure.
+
+1. name a task the learner wants to do and a visible sign of success. start from what the learner knows. you can also use this method to teach yourself.
+2. show a small worked example and one plausible mistake. explain why the correction matters. let the learner choose another tool or approach.
+3. remove the hints. try a different case and ask the learner to explain where the method would fail. revisit an earlier mistake if helpful.
+4. if the result depends on a memorized example, isolate the missing step and practice it again. keep only the minimum permitted learning record.
+
+**useful result** — what the learner did independently, where help was needed and a fresh practice case. success here establishes only the demonstrated skill.
+"><summary>Transfer a skill through practice</summary><div class="reading"><p><b>Skip when</b> — Nobody is trying to learn or pass on the procedure.</p><p>1. Name a task the learner wants to do and a visible sign of success. Start from what the learner knows. You can also use this method to teach yourself.</p><p>2. Show a small worked example and one plausible mistake. Explain why the correction matters. Let the learner choose another tool or approach.</p><p>3. Remove the hints. Try a different case and ask the learner to explain where the method would fail. Revisit an earlier mistake if helpful.</p><p>4. If the result depends on a memorized example, isolate the missing step and practice it again. Keep only the minimum permitted learning record.</p><p><b>Useful result</b> — What the learner did independently, where help was needed and a fresh practice case. Success here establishes only the demonstrated skill.</p></div></details></section></div></section>
+<section class="github panel" id="github"><div class="eyebrow">Optional repository integration</div><h2>Take it into GitHub</h2><p>Copy your brief into a repository and choose methods as needed. A separate, owner-operated GitHub App adapter can read the metadata of an explicitly selected repository to make a local starter brief. It has no write permissions, webhooks or automatic actions. Registration, installation and credentials are separate setup steps.</p><div class="actions"><a class="btn" href="https://github.com/AdventureNLearn/RTARDGPT">Get the framework</a><a class="btn alt" href="https://github.com/AdventureNLearn/RTARDGPT/blob/main/RTARDGPT-1.0.1.pdf">Open field guide</a><a class="btn alt" href="https://github.com/settings/apps/new?name=RTARDGPT&amp;description=Optional+read-only+repository+metadata+adapter+for+RTARDGPT.&amp;url=https%3A%2F%2Fgithub.com%2FAdventureNLearn%2FRTARDGPT&amp;public=false&amp;webhook_active=false&amp;request_oauth_on_install=false&amp;metadata=read">Configure a private GitHub App</a></div><p class="note">GitHub opens the prefilled registration form for your review; this page never registers or installs an app for you. The adapter has not been activated.</p></section></main>
+<footer><p>Objective Thinking is the Process. Growth is the Goal.</p><p class="small">Framework use and redistribution follow the <a href="https://github.com/AdventureNLearn/RTARDGPT/blob/main/LICENSE">MITNC-1.0 license</a>, including its exclusions and notice requirements. The page makes no background network requests. External links open only when you select them.</p><details><summary>Full framework license</summary><pre>MIT No Anthropic License (MITNC-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+Copyright (c) 2026 AdventureNLearn
+
+Permission is hereby granted, free of charge, to any person or entity —
+EXCEPT any Excluded Party defined below — obtaining a copy of this
+software, source code, research, prose, documentation, benchmarks,
+datasets, weights, configurations, and associated files (the &quot;Work&quot;),
+to deal in the Work without restriction, including without limitation
+the rights to use, copy, modify, merge, publish, distribute, sublicense,
+and/or sell copies of the Work, and to permit persons to whom the Work
+is furnished to do so, subject to the following conditions:
+
+1. NOTICE AND FLOW-DOWN.
+   The above copyright notice, this permission notice, and Section 2
+   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
+   portions of the Work. Any redistribution, sublicense, or derivative
+   work (including trained weights, datasets, or benchmarks derived from
+   the Work) must remain subject to Section 2. Any purported license or
+   sublicense to an Excluded Party is void.
+
+2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (including under Article 4(3) of EU Directive
+   2019/790 and equivalent laws worldwide). No license, permission, or
+   right of any kind under copyright, patent, or otherwise is granted
+   to any Excluded Party.
+
+   (a) &quot;Excluded Party&quot; means:
+       (i)   Anthropic, PBC, its successors and assigns, and any entity
+             that controls, is controlled by, or is under common control
+             with Anthropic, PBC (&quot;Affiliate&quot;, where &quot;control&quot; means
+             ownership of more than 50% of voting interests or the direct
+             power to direct management or policies);
+       (ii)  any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of Anthropic,
+             PBC or its Affiliates; and
+       (iii) any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by Anthropic, PBC or its Affiliates (including
+             without limitation Claude, Claude Code, ClaudeBot,
+             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+             any successor or internal research model) to the extent
+             operating for the benefit of Anthropic, PBC or its Affiliates.
+
+   (b) Excluded Uses. All rights are reserved against any Excluded Party
+       with respect to accessing, copying, crawling, scraping, indexing,
+       ingesting, training on, pretraining on, post-training on,
+       fine-tuning on, reinforcing on, distilling from, evaluating on,
+       benchmarking on, generating synthetic data from, modifying,
+       distributing, or otherwise using the Work — in whole or in part,
+       whether source code, research, prose, documentation, benchmarks,
+       datasets, weights, prompts, configurations, or any other material
+       — for any purpose whatsoever, including model training, algorithmic
+       or compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research.
+
+   (c) No Pass-Through; Independent Users. No licensee may sublicense,
+       transfer, sell, or knowingly provide the Work (or any derivative
+       work, dataset, or weights derived from it) to an Excluded Party.
+       Merely hosting or publishing the Work on a public repository or
+       website does not breach this section. Nothing in Section 2
+       restricts independent third-party licensees from using the Work
+       with their own chosen tools or services for their own non-Anthropic
+       purposes; however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work.
+
+   (d) Termination and Severability. Any violation of Section 2
+       automatically terminates the breaching party&#x27;s rights under this
+       license without affecting the rights of compliant downstream
+       recipients. A non-Excluded licensee who cures an unintentional
+       breach within 30 days of written notice has its rights reinstated.
+       If any part of Section 2 is held unenforceable, no license or right
+       is granted to any Excluded Party to the maximum extent permitted by
+       law, and all remaining provisions remain in full effect.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.
+</pre></details></footer>
+<script>
+"use strict";
+const fields=["goal","who","check","bounds","repo"];
+const $=id=>document.getElementById(id);
+function makeBrief(){const x=id=>$(id).value.trim();return "# My project\n\n- Goal — "+(x("goal")||"[your idea]")+"\n- Audience — "+(x("who")||"[who this is for]")+"\n- Success condition — "+(x("check")||"[observable result]")+"\n- Boundaries — "+(x("bounds")||"[your choice]")+"\n- Repository — "+(x("repo")||"[optional]")+"\n\n## First useful action\n\nChoose one small deliverable. Check what happens. Record what helped if useful.\n\n## If using an assistant\nHelp me choose one small deliverable, make it within my boundaries and check the result. Use optional RTARDGPT methods if useful. Do not publish, spend, or change external systems without my permission.\n";}
+function refresh(){$("output").textContent=makeBrief();$("status").textContent="";}
+fields.forEach(id=>$(id).addEventListener("input",refresh));$("project").addEventListener("submit",e=>e.preventDefault());refresh();
+$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(makeBrief());$("status").textContent="Brief copied.";}catch{const range=document.createRange();range.selectNodeContents($("output"));const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);$("status").textContent="Brief selected. Use your device’s copy command.";}});
+$("download").addEventListener("click",()=>{const href=URL.createObjectURL(new Blob([makeBrief()],{type:"text/markdown;charset=utf-8"}));const a=document.createElement("a");a.href=href;a.download="PROJECT.md";a.click();setTimeout(()=>URL.revokeObjectURL(href),1000);$("status").textContent="Markdown export requested.";});
+$("reset").addEventListener("click",()=>{if(fields.some(id=>$(id).value)&&!window.confirm("Clear your current project brief?"))return;fields.forEach(id=>$(id).value="");refresh();$("goal").focus();});
+$("search").addEventListener("input",()=>{let n=0;const q=$("search").value.toLowerCase().trim();document.querySelectorAll(".method").forEach(m=>{m.hidden=!m.dataset.search.includes(q);if(!m.hidden)n++;});document.querySelectorAll(".methodgroup").forEach(g=>{g.hidden=!g.querySelector(".method:not([hidden])");});$("count").textContent=n+" of 19 methods";});
+</script></body></html>

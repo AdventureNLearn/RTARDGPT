@@ -1,5 +1,11 @@
 # RTARDGPT changelog
 
+## Unreleased — Web app and optional GitHub integration
+
+- Adds the branded static website, project brief builder, searchable method library and Markdown export.
+- Prepares the separate, metadata-only GitHub App adapter and registration configuration.
+- Hosting, app registration and installation are distinct from merging the source.
+
 ## v1.0.1 — Learn through real work
 
 - Make field notes optional and useful even after a single experience.
